@@ -1,0 +1,2286 @@
+/* Mobile */
+
+position: relative;
+width: 375px;
+height: 7420px;
+
+background: #FFFFFF;
+
+
+/* background */
+
+position: absolute;
+width: 375px;
+height: 667px;
+left: calc(50% - 375px/2);
+top: 0px;
+
+background: url(.png), linear-gradient(180deg, #E7E7E7 0%, #1A1A1A 100%);
+
+
+/* Frame 24 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 50px;
+
+position: absolute;
+width: 375px;
+height: 6793px;
+left: 0px;
+top: 527px;
+
+
+
+/* post */
+
+box-sizing: border-box;
+
+width: 375px;
+height: 758px;
+
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* title */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 4px 10px;
+
+position: absolute;
+width: 371px;
+height: 52px;
+left: 2px;
+top: 2px;
+
+background: #FFFFFF;
+
+
+/* Фритрек и нулевой спринт: Подготовка к работе */
+
+width: 351px;
+height: 44px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 785;
+font-size: 18px;
+line-height: 22px;
+display: flex;
+align-items: center;
+
+color: #000000;
+font-variation-settings: 'slnt' 0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 371px;
+height: 371px;
+left: calc(50% - 371px/2 - 0px);
+top: 56px;
+
+background: url(image.png), #FFFFFF;
+border-width: 2px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* watermark */
+
+position: absolute;
+width: 98px;
+height: 14px;
+left: 250px;
+top: 81px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+mix-blend-mode: hard-light;
+opacity: 0.5;
+border: 1px solid #FFFFFF;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 25px;
+gap: 25px;
+
+position: absolute;
+width: 371px;
+height: 327px;
+left: 2px;
+top: 429px;
+
+background: #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 321px;
+height: 214px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее. */
+
+width: 321px;
+height: 147px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Место для ваших воспоминаний о начале обучения. */
+
+width: 321px;
+height: 42px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* buttons */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 169px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* heart */
+
+width: 27px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* button-body */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 17px;
+gap: 10px;
+
+width: 130px;
+height: 38px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Like */
+
+width: 56px;
+height: 13px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* post */
+
+box-sizing: border-box;
+
+width: 375px;
+height: 820px;
+
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* title */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 4px 10px;
+
+position: absolute;
+width: 371px;
+height: 30px;
+left: 2px;
+top: 2px;
+
+background: #FFFFFF;
+
+
+/* 1 спринт: Я — чистый лист */
+
+width: 351px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 785;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #000000;
+font-variation-settings: 'slnt' 0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 371px;
+height: 371px;
+left: calc(50% - 371px/2 - 0px);
+top: 34px;
+
+background: url(image.png), #FFFFFF;
+border-width: 2px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* watermark */
+
+position: absolute;
+width: 98px;
+height: 14px;
+left: 250px;
+top: 59px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+mix-blend-mode: hard-light;
+opacity: 0.5;
+border: 1px solid #FFFFFF;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 25px;
+gap: 25px;
+
+position: absolute;
+width: 371px;
+height: 411px;
+left: 2px;
+top: 407px;
+
+background: #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 321px;
+height: 298px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* На первых этапах мы работали со страхами и сомнениями, которые часто испытывают новички. Один из них — страх перед чистым листом. Это, конечно же, намного сложнее, чем боязнь куска бумаги. Часто за этим ощущением скрываются более глубокие вопросы: с чего начать? а вдруг будет слишком сложно? что, если я не справлюсь? */
+
+width: 321px;
+height: 231px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Место для ваших воспоминаний о начале первого спринта. */
+
+width: 321px;
+height: 42px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* buttons */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 169px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* heart */
+
+width: 27px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* button-body */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 17px;
+gap: 10px;
+
+width: 130px;
+height: 38px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Like */
+
+width: 56px;
+height: 13px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* post */
+
+box-sizing: border-box;
+
+width: 375px;
+height: 736px;
+
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* title */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 4px 10px;
+
+position: absolute;
+width: 371px;
+height: 30px;
+left: 2px;
+top: 2px;
+
+background: #FFFFFF;
+
+
+/* 1 спринт: А если не получится? */
+
+width: 351px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 785;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #000000;
+font-variation-settings: 'slnt' 0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 371px;
+height: 371px;
+left: calc(50% - 371px/2);
+top: 34px;
+
+background: url(image.png), #FFFFFF;
+border-width: 2px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* watermark */
+
+position: absolute;
+width: 98px;
+height: 14px;
+left: 250px;
+top: 59px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+mix-blend-mode: hard-light;
+opacity: 0.5;
+border: 1px solid #FFFFFF;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 25px;
+gap: 25px;
+
+position: absolute;
+width: 371px;
+height: 327px;
+left: 2px;
+top: 407px;
+
+background: #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 321px;
+height: 214px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться успехами и поверить в себя. */
+
+width: 321px;
+height: 147px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Место для ваших воспоминаний об окончании первого спринта. */
+
+width: 321px;
+height: 42px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* buttons */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 169px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* heart */
+
+width: 27px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* button-body */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 17px;
+gap: 10px;
+
+width: 130px;
+height: 38px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Like */
+
+width: 56px;
+height: 13px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* post */
+
+box-sizing: border-box;
+
+width: 375px;
+height: 799px;
+
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* title */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 4px 10px;
+
+position: absolute;
+width: 371px;
+height: 30px;
+left: 2px;
+top: 2px;
+
+background: #FFFFFF;
+
+
+/* 2 спринт: Погоня за идеалом */
+
+width: 351px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 785;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #000000;
+font-variation-settings: 'slnt' 0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 371px;
+height: 371px;
+left: calc(50% - 371px/2);
+top: 34px;
+
+background: url(image.png), #FFFFFF;
+border-width: 2px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* watermark */
+
+position: absolute;
+width: 98px;
+height: 14px;
+left: 250px;
+top: 59px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+mix-blend-mode: hard-light;
+opacity: 0.5;
+border: 1px solid #FFFFFF;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 25px;
+gap: 25px;
+
+position: absolute;
+width: 371px;
+height: 390px;
+left: 2px;
+top: 407px;
+
+background: #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 321px;
+height: 277px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы сделать идеально, старались просто сделать. */
+
+width: 321px;
+height: 210px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Место для ваших воспоминаний о начале второго спринта. */
+
+width: 321px;
+height: 42px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* buttons */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 169px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* heart */
+
+width: 27px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* button-body */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 17px;
+gap: 10px;
+
+width: 130px;
+height: 38px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Like */
+
+width: 56px;
+height: 13px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* post */
+
+box-sizing: border-box;
+
+width: 375px;
+height: 841px;
+
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* title */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 4px 10px;
+
+position: absolute;
+width: 371px;
+height: 30px;
+left: 2px;
+top: 2px;
+
+background: #FFFFFF;
+
+
+/* 2 спринт: О тех, кто рядом */
+
+width: 351px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 785;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #000000;
+font-variation-settings: 'slnt' 0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 371px;
+height: 371px;
+left: calc(50% - 371px/2);
+top: 34px;
+
+background: url(image.png), #FFFFFF;
+border-width: 2px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* watermark */
+
+position: absolute;
+width: 98px;
+height: 14px;
+left: 250px;
+top: 59px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+mix-blend-mode: hard-light;
+opacity: 0.5;
+border: 1px solid #FFFFFF;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 25px;
+gap: 25px;
+
+position: absolute;
+width: 371px;
+height: 432px;
+left: 2px;
+top: 407px;
+
+background: #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 321px;
+height: 319px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали, что одни против целого мира). Вас окружали одногруппники, команда сопровождения и просто близкие люди, которым можно пожаловаться, если очередной макет просто так не поддавался. Осваивать что-то новое легче, когда рядом есть единомышленники, не правда ли? */
+
+width: 321px;
+height: 252px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Место для ваших воспоминаний об окончании второго спринта. */
+
+width: 321px;
+height: 42px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* buttons */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 169px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* heart */
+
+width: 27px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* button-body */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 17px;
+gap: 10px;
+
+width: 130px;
+height: 38px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Like */
+
+width: 56px;
+height: 13px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* post */
+
+box-sizing: border-box;
+
+width: 375px;
+height: 715px;
+
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* title */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 4px 10px;
+
+position: absolute;
+width: 371px;
+height: 30px;
+left: 2px;
+top: 2px;
+
+background: #FFFFFF;
+
+
+/* 3 спринт: Обходные стратегии */
+
+width: 351px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 785;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #000000;
+font-variation-settings: 'slnt' 0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 371px;
+height: 371px;
+left: calc(50% - 371px/2);
+top: 34px;
+
+background: url(image.png), #FFFFFF;
+border-width: 2px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* watermark */
+
+position: absolute;
+width: 98px;
+height: 14px;
+left: 250px;
+top: 59px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+mix-blend-mode: hard-light;
+opacity: 0.5;
+border: 1px solid #FFFFFF;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 25px;
+gap: 25px;
+
+position: absolute;
+width: 371px;
+height: 306px;
+left: 2px;
+top: 407px;
+
+background: #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 321px;
+height: 193px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* На этом курсе вы постоянно решали разные задачи. В какой-то момент вам могло показаться, что решения просто иссякли. Значит, пришло время посмотреть на задачу под другим углом. */
+
+width: 321px;
+height: 126px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Место для ваших воспоминаний о начале третьего спринта. */
+
+width: 321px;
+height: 42px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* buttons */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 169px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* heart */
+
+width: 27px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* button-body */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 17px;
+gap: 10px;
+
+width: 130px;
+height: 38px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Like */
+
+width: 56px;
+height: 13px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* post */
+
+box-sizing: border-box;
+
+width: 375px;
+height: 778px;
+
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+
+/* title */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 4px 10px;
+
+position: absolute;
+width: 371px;
+height: 30px;
+left: 2px;
+top: 2px;
+
+background: #FFFFFF;
+
+
+/* 3 спринт: Когда опускаются руки */
+
+width: 351px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 785;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #000000;
+font-variation-settings: 'slnt' 0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 371px;
+height: 371px;
+left: calc(50% - 371px/2);
+top: 34px;
+
+background: url(image.png), #FFFFFF;
+border-width: 2px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* watermark */
+
+position: absolute;
+width: 98px;
+height: 14px;
+left: 250px;
+top: 59px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+mix-blend-mode: hard-light;
+opacity: 0.5;
+border: 1px solid #FFFFFF;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 25px;
+gap: 25px;
+
+position: absolute;
+width: 371px;
+height: 369px;
+left: 2px;
+top: 407px;
+
+background: #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 321px;
+height: 256px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться, и жизнь не забыть пожить. В такие моменты очень нужна концентрация. Вспомните, откуда вы её черпали. */
+
+width: 321px;
+height: 189px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Место для ваших воспоминаний об окончании третьего спринта. */
+
+width: 321px;
+height: 42px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* buttons */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 169px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* heart */
+
+width: 27px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* button-body */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 17px;
+gap: 10px;
+
+width: 130px;
+height: 38px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Like */
+
+width: 56px;
+height: 13px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* post */
+
+box-sizing: border-box;
+
+width: 375px;
+height: 862px;
+
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+
+/* title */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 4px 10px;
+
+position: absolute;
+width: 371px;
+height: 30px;
+left: 2px;
+top: 2px;
+
+background: #FFFFFF;
+
+
+/* «Сейчас я здесь» */
+
+width: 351px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 785;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #000000;
+font-variation-settings: 'slnt' 0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 371px;
+height: 371px;
+left: calc(50% - 371px/2);
+top: 34px;
+
+background: url(image.png), #FFFFFF;
+border-width: 2px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* watermark */
+
+position: absolute;
+width: 98px;
+height: 14px;
+left: 250px;
+top: 59px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+mix-blend-mode: hard-light;
+opacity: 0.5;
+border: 1px solid #FFFFFF;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 25px;
+gap: 25px;
+
+position: absolute;
+width: 371px;
+height: 453px;
+left: 2px;
+top: 407px;
+
+background: #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 321px;
+height: 340px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых, впереди ещё много материала про «красотищу». Во-вторых, с окончанием курса учёба не заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его полностью не получится, но это тот случай, когда важен сам процесс познания. Ведь часто путь — и есть результат. */
+
+width: 321px;
+height: 252px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Место, чтобы остановиться, подумать и написать, что вы чувствуете в этой точке пути. */
+
+width: 321px;
+height: 63px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 21px;
+/* or 117% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* buttons */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 169px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* heart */
+
+width: 27px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* button-body */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 17px;
+gap: 10px;
+
+width: 130px;
+height: 38px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Like */
+
+width: 56px;
+height: 13px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* button */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 15px 20px;
+gap: 8px;
+
+width: 306px;
+height: 84px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 8;
+flex-grow: 0;
+
+
+/* floppy */
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+/* Сохранить на память */
+
+width: 266px;
+height: 14px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 90%;
+/* or 13px */
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* header */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 375px;
+height: 327px;
+left: calc(50% - 375px/2);
+top: 100px;
+overflow-y: scroll;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+border-radius: 0px;
+
+
+/* theme */
+
+position: absolute;
+visibility: hidden;
+width: 84px;
+height: 70px;
+left: calc(50% - 84px/2 + 10.5px);
+top: 230px;
+
+
+
+/* темно */
+
+position: absolute;
+width: 70px;
+height: 14px;
+left: calc(50% - 70px/2 + 3.5px);
+bottom: 83px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+
+
+/* авто */
+
+position: absolute;
+width: 56px;
+height: 14px;
+left: calc(50% - 56px/2 - 3.5px);
+bottom: 55px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+
+
+/* светло */
+
+position: absolute;
+width: 84px;
+height: 14px;
+left: calc(50% - 84px/2 + 10.5px);
+bottom: 27px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+opacity: 0.6;
+
+
+/* logo-group */
+
+position: absolute;
+width: 343px;
+height: 83px;
+left: calc(50% - 343px/2);
+top: 122px;
+
+
+
+/* закрывающий тег */
+
+position: absolute;
+width: 210px;
+height: 14px;
+left: calc(50% - 210px/2 + 0.5px);
+top: 191px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+
+
+/* </HTML> */
+
+position: absolute;
+width: 343px;
+height: 49px;
+left: calc(50% - 343px/2);
+top: 122px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 49px;
+line-height: 49px;
+/* identical to box height */
+display: flex;
+align-items: flex-end;
+text-transform: uppercase;
+
+color: #000000;
+
+
+
+/* pointer animation */
+
+position: absolute;
+visibility: hidden;
+width: 16px;
+height: 13px;
+left: 137px;
+top: 286px;
+
+
+
+/* ▶ */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 0px;
+bottom: -1px;
+
+font-family: 'Press Start 2P';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 14px;
+/* identical to box height */
+text-transform: uppercase;
+
+color: #000000;
+
+opacity: 0.6;

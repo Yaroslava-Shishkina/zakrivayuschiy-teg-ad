@@ -1,0 +1,85 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 21">
+  <symbol id="floppy" viewBox="0 0 21 21" fill="currentColor">
+    <rect width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="1.61523" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="3.23047" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="4.8457" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="8.07715" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="9.69238" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="12.9229" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="14.5381" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="16.1543" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="17.7695" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="16.1539" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="14.5384" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="12.9231" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="11.3077" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="9.69235" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="8.07688" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="6.46152" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="4.84616" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="1.61533" y="-7.06107e-08" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="17.7693" y="1.61523" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="3.23047" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="1.61523" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="4.8457" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="14.5384" y="3.23047" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="14.5384" y="1.61523" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="14.5384" y="4.8457" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="11.3077" y="3.23047" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="11.3077" y="1.61523" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="11.3077" y="4.8457" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="14.5384" y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="12.9231" y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="11.3077" y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="9.69235" y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="8.07688" y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="6.46152" y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="4.84616" y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="6.46191" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="16.1539" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="14.5384" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="12.9231" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="11.3077" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="9.69235" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="8.07688" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="6.46152" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="4.84616" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="11.3076" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="16.1539" y="12.9229" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="12.9229" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="16.1539" y="14.5381" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="14.5381" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="16.1539" y="16.1543" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="16.1543" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="17.7695" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="16.1539" y="17.7695" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="17.7693" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="16.1539" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="14.5384" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="12.9231" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="11.3077" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="9.69235" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="8.07688" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="6.46152" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="4.84616" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="3.23081" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="1.61533" y="19.3848" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="19.3846" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="17.7694" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="16.1541" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="14.5389" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="12.9227" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="11.3075" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="9.69223" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="8.077" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="6.46176" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="4.84653" width="1.61538" height="1.61538" fill="currentColor"/>
+    <rect x="19.3846" y="3.23032" width="1.61538" height="1.61538" fill="currentColor"/>
+  </symbol>
+</svg>
+
